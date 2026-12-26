@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#153b2d" />
+    <meta name="description" content="Find a random Christmas movie with OMDb." />
+    <title>Random Christmas Movie | 4spurkee_</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="container header-container">
+                <h1>4spurkee_</h1>
+                <nav aria-label="Main navigation">
+                    <ul>
+                        <li><a href="about.html">About me</a></li>
+                        <li><a href="https://4spurkee.github.io/index.html">Go back</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="project" aria-labelledby="projectTitle">
+                <div class="project-title">
+                    <h2 id="projectTitle">Random Christmas Movie</h2>
+                </div>
+
+                <p class="project-description">
+                    Need something festive to watch? Find a random Christmas movie.
+                </p>
+
+                <form class="search-form" id="searchForm">
+                    <label class="visually-hidden" for="movieSearch">Search for a movie</label>
+                    <input
+                        id="movieSearch"
+                        type="search"
+                        placeholder="Search for a movie title..."
+                        autocomplete="off"
+                    />
+                    <button class="search-button" type="submit">Search</button>
+                </form>
+
+                <p class="status" id="status" role="status" aria-live="polite">Finding a Christmas movie...</p>
+
+                <div class="movie-container" id="movieContainer" aria-live="polite">
+                    <div class="poster-frame" id="posterFrame">
+                        <div class="poster-placeholder">Your next Christmas movie</div>
+                    </div>
+
+                    <div class="movie-info">
+                        <h3 id="movieTitle">A Christmas movie is on its way</h3>
+                        <p class="movie-meta" id="movieMeta">Seasonal picks · Powered by OMDb</p>
+                        <p class="movie-plot" id="moviePlot">
+                            Press “Get New Movie” to discover something to watch.
+                        </p>
+                        <dl class="movie-details" id="movieDetails"></dl>
+                        <a class="imdb-link" id="imdbLink" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                            View on IMDb <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="form-wrapper">
+                    <button id="newMovieButton" type="button">Get New Movie</button>
+                    <button id="autoClickerButton" class="secondary-button" type="button" aria-pressed="false">
+                        AutoClicker: Off
+                    </button>
+                </div>
+                <p class="auto-note">AutoClicker changes the movie every 10 seconds.</p>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container footer-container">
+                <p>4spurkee_</p>
+                <p>© 2025. All rights NOT reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
